@@ -29,4 +29,5 @@ footer { padding: 20px 0 40px; color: var(--soft); font-size: 15px; }
 .hero .soon { display: inline-block; margin-top: 16px; padding: 10px 22px; border-radius: 16px; background: #ffb84a; color: var(--ink); text-shadow: none; font-weight: 800; }
 .shots { display: flex; gap: 16px; overflow-x: auto; padding: 32px max(16px, calc(50% - 520px)); margin: 0; list-style: none; scroll-snap-type: x proximity; }
 .shots li { flex: 0 0 min(230px, 62vw); scroll-snap-align: center; }
-.shots img { display: block; width: 100%; height: auto; border-radius: 20px; }
+.shots img, .shots video { display: block; width: 100%; height: auto; border-radius: 20px; }
+.shots video { background: #1c2850; }
