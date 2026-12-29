@@ -1,0 +1,32 @@
+:root { --ink: #26345f; --soft: #52638d; --line: #dce6f3; --blue: #1373b8; }
+* { box-sizing: border-box; }
+body { margin: 0; color: var(--ink); background: #e9f1fa; font: 17px/1.6 ui-rounded, "SF Pro Rounded", -apple-system, "Segoe UI", Roboto, sans-serif; }
+a { color: var(--blue); }
+a:focus-visible { outline: 3px solid #ffb84a; outline-offset: 3px; border-radius: 6px; }
+header, main, footer { width: min(100% - 32px, 720px); margin-inline: auto; }
+header { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 18px; padding: 18px 0; font-weight: 700; }
+header a { text-decoration: none; }
+header a:hover { text-decoration: underline; }
+.home { display: flex; align-items: center; gap: 10px; margin-right: auto; color: var(--ink); font-weight: 900; font-size: 19px; }
+.home img { width: 36px; height: 36px; border-radius: 9px; display: block; }
+main { background: #fff; border-radius: 24px; padding: 28px clamp(18px, 5vw, 40px) 36px; }
+h1 { font-size: 30px; line-height: 1.2; font-weight: 900; margin: 0 0 8px; text-wrap: balance; }
+h2 { font-size: 20px; line-height: 1.3; font-weight: 800; margin: 28px 0 4px; }
+p { margin: 6px 0; }
+.soft { color: var(--soft); }
+footer { padding: 20px 0 40px; color: var(--soft); font-size: 15px; }
+
+@media (max-width: 460px) { .home { flex-basis: 100%; } }
+
+/* Front page */
+.hero { background: #35b9f2 linear-gradient(#4cc6fa, #1f86dc); color: #fff; text-align: center; padding: 8px 16px 44px; }
+.hero header { width: min(100%, 1040px); text-align: left; }
+.hero header a { color: #fff; text-shadow: 0 1px 2px #0b4a86; }
+.hero > img { width: 148px; height: 148px; border-radius: 34px; margin-top: 18px; box-shadow: 0 10px 24px rgb(12 58 110 / .35); }
+.hero h1 { font-size: clamp(44px, 11vw, 72px); line-height: 1; margin: 20px 0 8px; text-shadow: 0 3px 0 #26345f; }
+.hero p { max-width: 34em; margin: 8px auto; text-shadow: 0 1px 2px #0b4a86; font-weight: 600; }
+.hero .tag { font-size: 22px; font-weight: 800; }
+.hero .soon { display: inline-block; margin-top: 16px; padding: 10px 22px; border-radius: 16px; background: #ffb84a; color: var(--ink); text-shadow: none; font-weight: 800; }
+.shots { display: flex; gap: 16px; overflow-x: auto; padding: 32px max(16px, calc(50% - 520px)); margin: 0; list-style: none; scroll-snap-type: x proximity; }
+.shots li { flex: 0 0 min(230px, 62vw); scroll-snap-align: center; }
+.shots img { display: block; width: 100%; height: auto; border-radius: 20px; }
